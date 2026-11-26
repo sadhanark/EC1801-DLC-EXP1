@@ -116,7 +116,6 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-
 <img width="1916" height="1075" alt="output waveform1" src="https://github.com/user-attachments/assets/dfc6ed99-2548-4b88-86e4-8fc8a693c656" />
 
 
